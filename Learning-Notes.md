@@ -100,7 +100,7 @@ Steps :
 					}
 				}
 				
-				Template:
+Template:
 				
 				<div>My name is {{name}}</div>
 				
@@ -111,7 +111,7 @@ Steps :
 							
 				</div>
 				
-				Other :
+Other (Property Binding):
 				<div>
 					<input #newname type="text">
 					<span [textContent]="newname.value"></span>
